@@ -8,7 +8,7 @@ metadata:
     alb.ingress.kubernetes.io/target-type: ip
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
     alb.ingress.kubernetes.io/ssl-redirect: '443'
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:730335394111:certificate/fa2a58b2-ce54-44b8-b677-d98b065c2ff8
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-northeast-2:****:certificate/****
 spec:
   ingressClassName: alb
   rules:

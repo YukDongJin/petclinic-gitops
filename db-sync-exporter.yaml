@@ -37,9 +37,9 @@ spec:
             - name: ORA_DSN
               value: "182.226.30.54:1521/PETCLINICDB1"
             - name: ORA_USER
-              value: "dongjin"
+              value: "****"
             - name: ORA_PASS
-              value: "Samta306305!"
+              value: "****"
           command: ["/bin/sh", "-c"]
           args:
             - |

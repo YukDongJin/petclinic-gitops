@@ -10,9 +10,9 @@ vpc:
   subnets:
     private:
       ap-northeast-2a:
-        id: subnet-0231aac116fbdace6
+        id: subnet-***
       ap-northeast-2c:
-        id: subnet-0cb1e446684f5317b
+        id: subnet-***
 
 iam:
   withOIDC: true  # ALB Controller, ESO, Autoscaler 연동을 위해 OIDC 자동 활성화
